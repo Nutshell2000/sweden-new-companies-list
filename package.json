@@ -1,0 +1,14 @@
+{
+  "name": "sweden-new-companies-list",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Every company registered in Sweden in the last N days, or any segment by SNI industry code, city, postcode, legal form or name, from the official Bolagsverket and SCB open data. Org.nr, VAT number, address and business description. No scraping.",
+  "scripts": {
+    "start": "node example.mjs"
+  },
+  "dependencies": {
+    "apify-client": "^2.9.0"
+  },
+  "license": "MIT"
+}
